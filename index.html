@@ -91,7 +91,7 @@ button.act:hover{ filter:brightness(1.08); }
   </div>
 
   <div class="row r3">
-    <div class="ctl"><label>Learning rate h (&times; 10⁻⁶)</label><input type="text" id="lr" value="1"></div>
+    <div class="ctl"><label>Learning rate h (&times; 10⁻⁶)</label><input type="text" id="lr" value="5"></div>
     <div class="ctl"><label>Warmup (burn-in) iterations</label><input type="text" id="warmup" value="200000"></div>
     <div class="ctl"><label>Visualization points</label><input type="text" id="vispts" value="20000"></div>
   </div>
@@ -273,7 +273,7 @@ document.getElementById('themeBtn').addEventListener('click',function(){
 });
 
 document.getElementById('prefix1').addEventListener('click',function(){
-  var set={beta1:0.9,beta1_t:0.9,beta2:0.5,beta2_t:0.5,lr:'1',eps:'1e-7',
+  var set={beta1:0.9,beta1_t:0.9,beta2:0.5,beta2_t:0.5,lr:'5',eps:'1e-7',
     lam1:'0.5',lam2:'0.8',lam3:'1.18',
     tx:-106,tx_t:-106,ty:-95.5,ty_t:-95.5,tz:-143.5,tz_t:-143.5,
     x01:'0.3',x02:'0.4',x03:'-0.3',m01:'0.0',m02:'0.0',m03:'0.0',v01:'0.2',v02:'0.2',v03:'0.2',

@@ -17,11 +17,11 @@ window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg
 </style>
 </head>
 <body>
-<header><button id="themeBtn">Switch to light mode</button><h1>Adam on a quadratic loss</h1><p>Choose a loss function, the hyperparameters and a starting point. The page runs Adam without bias correction and plots the parameters and both moment estimates.</p></header>
+<header><button id="themeBtn">Switch to light mode</button><h1>Adam on a quadratic loss</h1></header>
 <div class="wrap">
 <section class="panel">
 <div class="formula">
-The loss function is
+We use a quadratic loss function described as follows:
 \[f(x)=\tfrac12x^\top A x,\qquad A=Q\Lambda Q^\top,\qquad Q=R_z(\theta_z)R_y(\theta_y)R_x(\theta_x).\]
 You choose the eigenvalues \(\lambda_i\) and the three rotation angles, in degrees. The rotations act on column vectors.
 <br><br>The page works in the rescaled variables
